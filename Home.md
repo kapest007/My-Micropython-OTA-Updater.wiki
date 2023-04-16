@@ -8,7 +8,6 @@ Die Versionierung muss nach den Vorgaben von Github, als als Tag vorliegen. Der 
 
 Die Software besteht aus ota.py und benötigt im Dateisystem auf dem M5-Gerät in der selben Ebene noch die Dateien:
 * wlansecrets.py - Für die Zugangsdaten zum Wlan.
-* m5imports.py - Enthält die für M5 erforderlichen Importanweisungen.
 * job.json - Enthält die erforderlichen Daten der upzudatenden Dateien.
 * current_versions.json - Enthält die aktuellen Versionsnummern der upzudatenden Dateien.
 
