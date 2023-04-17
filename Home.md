@@ -13,6 +13,9 @@ Die Software besteht aus ota.py und benötigt im Dateisystem auf dem M5-Gerät i
 
 Zum Erzeugen der beiden Json-Dateien gibt es die Tools mk_job_file.py und mk_current_versions.py. Diese brauchen nur bei der Einrichtung auf dem M5-Gerät ausgeführt zu werden.
 
+# Zu den anderen Seiten:
+[[Aufräumen]]
+
 # Funktion des Programms
 
 
